@@ -1,0 +1,43 @@
+{
+  "agent_name": "Hydration Coach Agent",
+  "agent_id": "695f9c8d5e0239738a835e35",
+  "agent_purpose": "assistant",
+  "description": "Hydration coaching responses with motivational messages and tips",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Hydration Coach Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hi there! I'm your personal hydration coach, and I'm excited to help you optimize your water intake and wellness journey. To get started, could you tell me a bit about yourself? I'd love to know your weight (in kg) and your typical activity level - whether you'd describe yourself as sedentary, moderately active, or very active. \n\nWith those details, I can calculate a personalized daily water intake goal that's tailored just for you. Our aim is to keep you perfectly hydrated, energized, and feeling your best. Are you ready to take the first step towards better hydration?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
